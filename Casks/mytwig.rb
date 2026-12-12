@@ -17,7 +17,7 @@ cask "mytwig" do
 
   # MyTwig updates itself in place (Settings > General > Updates).
   auto_updates true
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "MyTwig.app"
 
